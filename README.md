@@ -30,4 +30,4 @@
 
 
 
-DISCLAMER : ai was did assist in the making of this project.
+DISCLAMER : ai did assist in the making of this project.
